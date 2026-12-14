@@ -1,0 +1,13 @@
+MODE,INVAL,property,result,distinct_states
+inter,TRUE,Union,OK,745
+inter,TRUE,AInterOld,OK,745
+inter,TRUE,AInterNew,OK,745
+inter,TRUE,NeverDone,VIOLATED,577
+inter,FALSE,Union,VIOLATED,1034
+inter,FALSE,AInterOld,OK,2750
+inter,FALSE,AInterNew,VIOLATED,991
+inter,FALSE,NeverDone,VIOLATED,1005
+naive,TRUE,Union,VIOLATED,143
+naive,TRUE,AInterOld,OK,950
+naive,TRUE,AInterNew,OK,950
+naive,TRUE,NeverDone,VIOLATED,275

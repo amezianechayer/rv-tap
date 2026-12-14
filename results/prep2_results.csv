@@ -1,0 +1,37 @@
+case,PATHS,PROT,DRAIN,DRAINPT,POSTED,COHERENT,FLUSH,CANDW,property,result,distinct_states
+candidate_written_before_v01,"{""hart"", ""dma1""}","{""cpu"", ""chk1""}",TRUE,"""visible""",FALSE,TRUE,FALSE,"""before""",Integrity,VIOLATED,5882
+candidate_written_before_v01,"{""hart"", ""dma1""}","{""cpu"", ""chk1""}",TRUE,"""visible""",FALSE,TRUE,FALSE,"""before""",Stable,OK,5972
+candidate_written_before_v01,"{""hart"", ""dma1""}","{""cpu"", ""chk1""}",TRUE,"""visible""",FALSE,TRUE,FALSE,"""before""",NeverDone,VIOLATED,5879
+candidate_before_checked,"{""hart"", ""dma1""}","{""cpu"", ""chk1""}",TRUE,"""visible""",FALSE,TRUE,FALSE,"""check""",Integrity,OK,5944
+candidate_before_checked,"{""hart"", ""dma1""}","{""cpu"", ""chk1""}",TRUE,"""visible""",FALSE,TRUE,FALSE,"""check""",Stable,OK,5944
+candidate_before_checked,"{""hart"", ""dma1""}","{""cpu"", ""chk1""}",TRUE,"""visible""",FALSE,TRUE,FALSE,"""check""",NeverDone,VIOLATED,5944
+reference_v02,"{""hart"", ""dma1""}","{""cpu"", ""chk1""}",TRUE,"""visible""",FALSE,TRUE,FALSE,"""after""",Integrity,OK,5851
+reference_v02,"{""hart"", ""dma1""}","{""cpu"", ""chk1""}",TRUE,"""visible""",FALSE,TRUE,FALSE,"""after""",Stable,OK,5851
+reference_v02,"{""hart"", ""dma1""}","{""cpu"", ""chk1""}",TRUE,"""visible""",FALSE,TRUE,FALSE,"""after""",NeverDone,VIOLATED,5851
+second_bridge_unprotected,"{""hart"", ""dma1"", ""dma2""}","{""cpu"", ""chk1""}",TRUE,"""visible""",FALSE,TRUE,FALSE,"""after""",Integrity,VIOLATED,13996
+second_bridge_unprotected,"{""hart"", ""dma1"", ""dma2""}","{""cpu"", ""chk1""}",TRUE,"""visible""",FALSE,TRUE,FALSE,"""after""",Stable,VIOLATED,13857
+second_bridge_unprotected,"{""hart"", ""dma1"", ""dma2""}","{""cpu"", ""chk1""}",TRUE,"""visible""",FALSE,TRUE,FALSE,"""after""",NeverDone,VIOLATED,13794
+second_bridge_protected,"{""hart"", ""dma1"", ""dma2""}","{""cpu"", ""chk1"", ""chk2""}",TRUE,"""visible""",FALSE,TRUE,FALSE,"""after""",Integrity,OK,24067
+second_bridge_protected,"{""hart"", ""dma1"", ""dma2""}","{""cpu"", ""chk1"", ""chk2""}",TRUE,"""visible""",FALSE,TRUE,FALSE,"""after""",Stable,OK,24067
+second_bridge_protected,"{""hart"", ""dma1"", ""dma2""}","{""cpu"", ""chk1"", ""chk2""}",TRUE,"""visible""",FALSE,TRUE,FALSE,"""after""",NeverDone,VIOLATED,24067
+unguarded_path,"{""hart"", ""dma1"", ""raw""}","{""cpu"", ""chk1""}",TRUE,"""visible""",FALSE,TRUE,FALSE,"""after""",Integrity,VIOLATED,13992
+unguarded_path,"{""hart"", ""dma1"", ""raw""}","{""cpu"", ""chk1""}",TRUE,"""visible""",FALSE,TRUE,FALSE,"""after""",Stable,VIOLATED,13868
+unguarded_path,"{""hart"", ""dma1"", ""raw""}","{""cpu"", ""chk1""}",TRUE,"""visible""",FALSE,TRUE,FALSE,"""after""",NeverDone,VIOLATED,13783
+no_drain,"{""hart"", ""dma1""}","{""cpu"", ""chk1""}",FALSE,"""visible""",FALSE,TRUE,FALSE,"""after""",Integrity,VIOLATED,8567
+no_drain,"{""hart"", ""dma1""}","{""cpu"", ""chk1""}",FALSE,"""visible""",FALSE,TRUE,FALSE,"""after""",Stable,VIOLATED,7651
+no_drain,"{""hart"", ""dma1""}","{""cpu"", ""chk1""}",FALSE,"""visible""",FALSE,TRUE,FALSE,"""after""",NeverDone,VIOLATED,7305
+posted_drain_on_ack,"{""hart"", ""dma1""}","{""cpu"", ""chk1""}",TRUE,"""acked""",TRUE,TRUE,FALSE,"""after""",Integrity,VIOLATED,13610
+posted_drain_on_ack,"{""hart"", ""dma1""}","{""cpu"", ""chk1""}",TRUE,"""acked""",TRUE,TRUE,FALSE,"""after""",Stable,VIOLATED,13394
+posted_drain_on_ack,"{""hart"", ""dma1""}","{""cpu"", ""chk1""}",TRUE,"""acked""",TRUE,TRUE,FALSE,"""after""",NeverDone,VIOLATED,13256
+posted_drain_on_visibility,"{""hart"", ""dma1""}","{""cpu"", ""chk1""}",TRUE,"""visible""",TRUE,TRUE,FALSE,"""after""",Integrity,OK,13007
+posted_drain_on_visibility,"{""hart"", ""dma1""}","{""cpu"", ""chk1""}",TRUE,"""visible""",TRUE,TRUE,FALSE,"""after""",Stable,OK,13007
+posted_drain_on_visibility,"{""hart"", ""dma1""}","{""cpu"", ""chk1""}",TRUE,"""visible""",TRUE,TRUE,FALSE,"""after""",NeverDone,VIOLATED,13007
+noncoherent_noflush,"{""hart"", ""dma1""}","{""cpu"", ""chk1""}",TRUE,"""visible""",FALSE,FALSE,FALSE,"""after""",Integrity,VIOLATED,5990
+noncoherent_noflush,"{""hart"", ""dma1""}","{""cpu"", ""chk1""}",TRUE,"""visible""",FALSE,FALSE,FALSE,"""after""",Stable,VIOLATED,5930
+noncoherent_noflush,"{""hart"", ""dma1""}","{""cpu"", ""chk1""}",TRUE,"""visible""",FALSE,FALSE,FALSE,"""after""",NeverDone,VIOLATED,5942
+noncoherent_flush,"{""hart"", ""dma1""}","{""cpu"", ""chk1""}",TRUE,"""visible""",FALSE,FALSE,TRUE,"""after""",Integrity,OK,5881
+noncoherent_flush,"{""hart"", ""dma1""}","{""cpu"", ""chk1""}",TRUE,"""visible""",FALSE,FALSE,TRUE,"""after""",Stable,OK,5881
+noncoherent_flush,"{""hart"", ""dma1""}","{""cpu"", ""chk1""}",TRUE,"""visible""",FALSE,FALSE,TRUE,"""after""",NeverDone,VIOLATED,5881
+noncoherent_flush_posted_ack,"{""hart"", ""dma1""}","{""cpu"", ""chk1""}",TRUE,"""acked""",TRUE,FALSE,TRUE,"""after""",Integrity,VIOLATED,13984
+noncoherent_flush_posted_ack,"{""hart"", ""dma1""}","{""cpu"", ""chk1""}",TRUE,"""acked""",TRUE,FALSE,TRUE,"""after""",Stable,VIOLATED,13628
+noncoherent_flush_posted_ack,"{""hart"", ""dma1""}","{""cpu"", ""chk1""}",TRUE,"""acked""",TRUE,FALSE,TRUE,"""after""",NeverDone,VIOLATED,13536

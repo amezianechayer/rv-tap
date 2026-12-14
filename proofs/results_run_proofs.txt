@@ -1,0 +1,12 @@
+== SANY TapInterProof
+Linting of module TapInterProof
+== TLC ChkHet
+Model checking completed. No error has been found.
+  because two distinct states had the same fingerprint:
+1143 states generated, 251 distinct states found, 0 states left on queue.
+== TLC without Sound: AInterNew
+Error: Invariant AInterNew is violated.
+344 states generated, 126 distinct states found, 60 states left on queue.
+== TLC without Sound: Drain
+Error: Invariant Drain is violated.
+1257 states generated, 288 distinct states found, 30 states left on queue.

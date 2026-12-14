@@ -1,0 +1,41 @@
+module,variant,options,property,result,distinct_states
+RVTAP,sync,crash=FALSE urgent=FALSE,ExclDecision,OK,114
+RVTAP,sync,crash=FALSE urgent=FALSE,ExclInFlight,VIOLATED ExclInFlight,57
+RVTAP,sync,crash=FALSE urgent=FALSE,Untouched,OK,114
+RVTAP,sync,crash=FALSE urgent=FALSE,AbortClean,OK,114
+RVTAP,sync,crash=FALSE urgent=FALSE,CompleteDrained,OK,114
+RVTAP,sync,crash=TRUE urgent=TRUE,ExclDecision,OK,272
+RVTAP,sync,crash=TRUE urgent=TRUE,ExclInFlight,VIOLATED ExclInFlight,144
+RVTAP,sync,crash=TRUE urgent=TRUE,Untouched,OK,272
+RVTAP,sync,crash=TRUE urgent=TRUE,AbortClean,OK,272
+RVTAP,sync,crash=TRUE urgent=TRUE,CompleteDrained,OK,272
+RVTAP,sync,LSpec,Ends,OK,114
+RVTAP,sync,LSpecBlock,Ends,VIOLATED (lasso),114
+RVTAP,inter,crash=FALSE urgent=FALSE,ExclDecision,OK,308
+RVTAP,inter,crash=FALSE urgent=FALSE,ExclInFlight,OK,308
+RVTAP,inter,crash=FALSE urgent=FALSE,Untouched,OK,308
+RVTAP,inter,crash=FALSE urgent=FALSE,AbortClean,OK,308
+RVTAP,inter,crash=FALSE urgent=FALSE,CompleteDrained,OK,308
+RVTAP,inter,crash=TRUE urgent=TRUE,ExclDecision,OK,660
+RVTAP,inter,crash=TRUE urgent=TRUE,ExclInFlight,OK,660
+RVTAP,inter,crash=TRUE urgent=TRUE,Untouched,OK,660
+RVTAP,inter,crash=TRUE urgent=TRUE,AbortClean,OK,660
+RVTAP,inter,crash=TRUE urgent=TRUE,CompleteDrained,OK,660
+RVTAP,inter,LSpec,Ends,OK,308
+RVTAP,inter,LSpecBlock,Ends,VIOLATED (lasso),308
+RVTAP,naive,crash=FALSE urgent=FALSE,ExclDecision,VIOLATED ExclDecision,66
+RVTAP,naive,crash=FALSE urgent=FALSE,ExclInFlight,VIOLATED ExclInFlight,62
+RVTAP,naive,crash=FALSE urgent=FALSE,Untouched,OK,206
+RVTAP,naive,crash=FALSE urgent=FALSE,AbortClean,OK,206
+RVTAP,naive,crash=FALSE urgent=FALSE,CompleteDrained,OK,206
+RVTAP,naive,crash=TRUE urgent=TRUE,ExclDecision,VIOLATED ExclDecision,154
+RVTAP,naive,crash=TRUE urgent=TRUE,ExclInFlight,VIOLATED ExclInFlight,168
+RVTAP,naive,crash=TRUE urgent=TRUE,Untouched,OK,456
+RVTAP,naive,crash=TRUE urgent=TRUE,AbortClean,OK,456
+RVTAP,naive,crash=TRUE urgent=TRUE,CompleteDrained,OK,456
+RVTAP,naive,LSpec,Ends,OK,206
+RVTAP,naive,LSpecBlock,Ends,VIOLATED (lasso),206
+RVTAP_prep,PROT={},DRAIN=TRUE,NoTOCTOU,VIOLATED NoTOCTOU,2412
+RVTAP_prep,"PROT={""dma""}",DRAIN=TRUE,NoTOCTOU,VIOLATED NoTOCTOU,2340
+RVTAP_prep,"PROT={""cpu"", ""dma""}",DRAIN=FALSE,NoTOCTOU,VIOLATED NoTOCTOU,3281
+RVTAP_prep,"PROT={""cpu"", ""dma""}",DRAIN=TRUE,NoTOCTOU,OK,3072

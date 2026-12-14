@@ -1,0 +1,7 @@
+== ChkHet
+Model checking completed. No error has been found.
+  because two distinct states had the same fingerprint:
+1143 states generated, 251 distinct states found, 0 states left on queue.
+== ChkBad
+Error: Assumption line 18, col 17 to line 20, col 48 of module TapInterProof is false.
+== ChkBad (assumption Sound checked by TLC on TapInterProof): assumption false

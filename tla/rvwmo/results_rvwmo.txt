@@ -1,0 +1,8 @@
+FenceWO=TRUE FenceIR=TRUE TableNew: No error has been found (72 distinct states found)
+FenceWO=TRUE FenceIR=TRUE ReadFinal: No error has been found (72 distinct states found)
+FenceWO=TRUE FenceIR=FALSE TableNew: No error has been found (158 distinct states found)
+FenceWO=TRUE FenceIR=FALSE ReadFinal: is violated (144 distinct states found)
+FenceWO=FALSE FenceIR=TRUE TableNew: is violated (31 distinct states found)
+FenceWO=FALSE FenceIR=TRUE ReadFinal: No error has been found (136 distinct states found)
+FenceWO=FALSE FenceIR=FALSE TableNew: is violated (29 distinct states found)
+FenceWO=FALSE FenceIR=FALSE ReadFinal: is violated (261 distinct states found)

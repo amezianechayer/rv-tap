@@ -1,0 +1,63 @@
+OpenSTA 2.0.17 GITDIR-NOT Copyright (c) 2019, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Startpoint: rst_n (input port clocked by core)
+Endpoint: _394_ (recovery check against rising-edge clock core)
+Path Group: **async_default**
+Path Type: max
+
+     Cap     Slew    Delay     Time   Description
+---------------------------------------------------------------------------
+            0.000    0.000    0.000   clock core (rise edge)
+                     0.000    0.000   clock network delay (ideal)
+                     2.000    2.000 ^ input external delay
+  29.690    0.100    0.000    2.000 ^ rst_n (in)
+            0.100    0.000    2.000 ^ _394_/RN (DFFR_X1)
+                              2.000   data arrival time
+
+            0.000   10.000   10.000   clock core (rise edge)
+                     0.000   10.000   clock network delay (ideal)
+                    -0.250    9.750   clock uncertainty
+                     0.000    9.750   clock reconvergence pessimism
+                              9.750 ^ _394_/CK (DFFR_X1)
+                     0.037    9.787   library recovery time
+                              9.787   data required time
+---------------------------------------------------------------------------
+                              9.787   data required time
+                             -2.000   data arrival time
+---------------------------------------------------------------------------
+                              7.787   slack (MET)
+
+
+Startpoint: urg_in (input port clocked by core)
+Endpoint: urg_out (output port clocked by core)
+Path Group: core
+Path Type: max
+
+     Cap     Slew    Delay     Time   Description
+---------------------------------------------------------------------------
+            0.000    0.000    0.000   clock core (rise edge)
+                     0.000    0.000   clock network delay (ideal)
+                     2.000    2.000 ^ input external delay
+   5.000    0.100    0.000    2.000 ^ urg_in (in)
+            0.100    0.000    2.000 ^ urg_out (out)
+                              2.000   data arrival time
+
+            0.000   10.000   10.000   clock core (rise edge)
+                     0.000   10.000   clock network delay (ideal)
+                    -0.250    9.750   clock uncertainty
+                     0.000    9.750   clock reconvergence pessimism
+                    -2.000    7.750   output external delay
+                              7.750   data required time
+---------------------------------------------------------------------------
+                              7.750   data required time
+                             -2.000   data arrival time
+---------------------------------------------------------------------------
+                              5.750   slack (MET)
+
+
+worst slack 5.75
+tns 0.00

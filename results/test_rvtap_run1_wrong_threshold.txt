@@ -1,0 +1,18 @@
+PASS T1 inter: decisions exclusive
+PASS T1 inter: exclusive including accesses in flight
+PASS T1 inter: every transaction completes  (t_c max 21, t_d max 22)
+PASS T2 sync: decisions exclusive
+PASS T2 sync: overlap with accesses in flight is observed (atomic switch is not physical exclusivity)  (32/40 runs)
+PASS T3 naive: non-exclusive decisions observed  (40/40 runs)
+PASS T4 abort leaves the old policy
+PASS T5 inter + coordinator crash: exclusive
+PASS T6 sync + external blocking: COMPLETE not bounded (some transactions never complete)  (27/40)
+FAIL T6 sync + external blocking: t_c still bounded  (t_c max 5)
+PASS T7 urgent revocation applied
+PASS T8 unrelated domain latency unchanged (no stall)
+PASS T8 a stalling participant delays the unrelated domain  (Z max 7 vs base 3)
+PASS T8 access outside the change never denied
+PASS T9 protection on every participant + drain: candidate exact  (40 completed)
+PASS T9 protection on one participant only: stale candidate observed  (35/40)
+PASS T9 no drain of earlier writes: stale candidate observed  (34/40)
+16/17 checks passed

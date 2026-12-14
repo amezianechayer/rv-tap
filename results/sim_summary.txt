@@ -1,0 +1,22 @@
+scenario                                   mode   outcomes                           t_c max t_d max  exclD  exclF  Zmax toctou
+base                                       sync   done                                     5      16   0/20  18/20     3 
+base                                       inter  done                                    21      22   0/20   0/20     3 
+base                                       naive  done                                     5      16  20/20  17/20     3 
+crash_in_commit                            sync   crashed                                 -1      -1   0/20  18/20     3 
+crash_in_commit                            inter  crashed                                 -1      -1   0/20   0/20     3 
+crash_in_commit                            naive  crashed                                 -1      -1  20/20  17/20     3 
+urgent_before_commit                       sync   urgent                                  -1      -1   0/20   0/20     3 
+urgent_before_commit                       inter  urgent                                  -1      -1   0/20   0/20     3 
+urgent_before_commit                       naive  urgent                                  -1      -1   0/20   0/20     3 
+external_block                             sync   done,not complete (completing)           5      12   0/20  17/20     3 
+external_block                             inter  done,not complete (drain)               15      16   0/20   0/20     3 
+external_block                             naive  done,not complete (completing)           5      10  20/20  18/20     3 
+silent_participant                         sync   participant silent: abort               -1      -1   0/20   0/20     3 
+silent_participant                         inter  participant silent: abort               -1      -1   0/20   0/20     3 
+silent_participant                         naive  participant silent: abort               -1      -1   0/20   0/20     3 
+stall_participant                          sync   done                                     7      16   0/20  12/20     7 
+stall_participant                          inter  done                                    20      21   0/20   0/20     7 
+stall_participant                          naive  done                                     7      13  20/20  17/20     7 
+toctou protect=dma drain=True              inter  done                                    20      21   0/20   0/20     3 ok,stale
+toctou protect=dma+cpu drain=False         inter  done                                    19      20   0/20   0/20     3 ok,stale
+toctou protect=dma+cpu drain=True          inter  done                                    20      21   0/20   0/20     3 ok

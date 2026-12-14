@@ -1,0 +1,37 @@
+ACKLVL: CAUGHT - acknowledgement not checked against the level register
+   seed 1: FAIL; AInterOld 0, AInterNew 0, Order 0, Drain 0, ExclTarget 0, Outcome 3, Reopen 0, UrgentHolds 0
+   seed 2: FAIL; AInterOld 0, AInterNew 0, Order 0, Drain 0, ExclTarget 0, Outcome 8, Reopen 0, UrgentHolds 0
+   seed 3: FAIL; AInterOld 0, AInterNew 0, Order 0, Drain 0, ExclTarget 0, Outcome 7, Reopen 0, UrgentHolds 0
+RECOVER: CAUGHT - recovery restarts phase 2 even when no participant is at level 2
+   seed 1: FAIL; AInterOld 0, AInterNew 0, Order 22, Drain 124, ExclTarget 277, Outcome 0, Reopen 0, UrgentHolds 0
+   seed 2: FAIL; AInterOld 0, AInterNew 0, Order 24, Drain 186, ExclTarget 281, Outcome 0, Reopen 0, UrgentHolds 0
+   seed 3: FAIL; AInterOld 0, AInterNew 0, Order 18, Drain 102, ExclTarget 252, Outcome 0, Reopen 0, UrgentHolds 0
+ROLLBACK: CAUGHT - no roll-back when a participant failed at level 0
+   seed 1: FAIL; AInterOld 0, AInterNew 0, Order 3, Drain 1, ExclTarget 1, Outcome 0, Reopen 0, UrgentHolds 0
+   seed 2: FAIL; AInterOld 0, AInterNew 0, Order 1, Drain 1, ExclTarget 1, Outcome 0, Reopen 0, UrgentHolds 0
+   seed 3: FAIL; AInterOld 0, AInterNew 0, Order 5, Drain 3, ExclTarget 7, Outcome 0, Reopen 0, UrgentHolds 0
+P1WAIT: CAUGHT - phase 1 ends on the first acknowledgement instead of all
+   seed 1: FAIL; AInterOld 0, AInterNew 0, Order 117, Drain 28, ExclTarget 164, Outcome 0, Reopen 0, UrgentHolds 0
+   seed 2: FAIL; AInterOld 0, AInterNew 0, Order 127, Drain 50, ExclTarget 223, Outcome 0, Reopen 0, UrgentHolds 0
+   seed 3: FAIL; AInterOld 0, AInterNew 0, Order 107, Drain 41, ExclTarget 162, Outcome 0, Reopen 0, UrgentHolds 0
+DRAIN: CAUGHT - drain skipped (phase 2 right after phase 1)
+   seed 1: FAIL; AInterOld 0, AInterNew 0, Order 0, Drain 1142, ExclTarget 1142, Outcome 0, Reopen 0, UrgentHolds 0
+   seed 2: FAIL; AInterOld 0, AInterNew 0, Order 0, Drain 1172, ExclTarget 1172, Outcome 0, Reopen 0, UrgentHolds 0
+   seed 3: FAIL; AInterOld 0, AInterNew 0, Order 0, Drain 971, ExclTarget 971, Outcome 0, Reopen 0, UrgentHolds 0
+DRAINFAIL: CAUGHT - drain does not wait for failed participants (first version)
+   seed 1: FAIL; AInterOld 0, AInterNew 0, Order 0, Drain 1, ExclTarget 1, Outcome 0, Reopen 0, UrgentHolds 0
+   seed 2: FAIL; AInterOld 0, AInterNew 0, Order 0, Drain 1, ExclTarget 1, Outcome 0, Reopen 0, UrgentHolds 0
+   seed 3: PASS; AInterOld 0, AInterNew 0, Order 0, Drain 0, ExclTarget 0, Outcome 0, Reopen 0, UrgentHolds 0
+CLEAR: SURVIVED - commands to failed participants not withdrawn at the end (first version)
+   seed 1: PASS; AInterOld 0, AInterNew 0, Order 0, Drain 0, ExclTarget 0, Outcome 0, Reopen 0, UrgentHolds 0
+   seed 2: PASS; AInterOld 0, AInterNew 0, Order 0, Drain 0, ExclTarget 0, Outcome 0, Reopen 0, UrgentHolds 0
+   seed 3: PASS; AInterOld 0, AInterNew 0, Order 0, Drain 0, ExclTarget 0, Outcome 0, Reopen 0, UrgentHolds 0
+REJOIN: CAUGHT - no resynchronization command to a participant that rejoins
+   seed 1: FAIL; AInterOld 0, AInterNew 0, Order 0, Drain 0, ExclTarget 0, Outcome 0, Reopen 60, UrgentHolds 0
+   seed 2: FAIL; AInterOld 0, AInterNew 0, Order 0, Drain 0, ExclTarget 0, Outcome 0, Reopen 51, UrgentHolds 0
+   seed 3: FAIL; AInterOld 0, AInterNew 0, Order 0, Drain 0, ExclTarget 0, Outcome 0, Reopen 68, UrgentHolds 0
+STARTWAIT: SURVIVED - start accepted while a command is outstanding
+   seed 1: PASS; AInterOld 0, AInterNew 0, Order 0, Drain 0, ExclTarget 0, Outcome 0, Reopen 0, UrgentHolds 0
+   seed 2: PASS; AInterOld 0, AInterNew 0, Order 0, Drain 0, ExclTarget 0, Outcome 0, Reopen 0, UrgentHolds 0
+   seed 3: PASS; AInterOld 0, AInterNew 0, Order 0, Drain 0, ExclTarget 0, Outcome 0, Reopen 0, UrgentHolds 0
+caught 7 / 9

@@ -1,0 +1,29 @@
+ACKLVL: SURVIVED - acknowledgement not checked against the level register
+   seed 1: PASS; AInterOld 0, AInterNew 0, Order 0, Drain 0, ExclTarget 0, UrgentHolds 0
+   seed 2: PASS; AInterOld 0, AInterNew 0, Order 0, Drain 0, ExclTarget 0, UrgentHolds 0
+   seed 3: PASS; AInterOld 0, AInterNew 0, Order 0, Drain 0, ExclTarget 0, UrgentHolds 0
+RECOVER: CAUGHT - recovery restarts phase 2 even when no participant is at level 2
+   seed 1: FAIL; AInterOld 0, AInterNew 0, Order 3, Drain 189, ExclTarget 191, UrgentHolds 0
+   seed 2: FAIL; AInterOld 0, AInterNew 0, Order 0, Drain 82, ExclTarget 82, UrgentHolds 0
+   seed 3: FAIL; AInterOld 0, AInterNew 0, Order 2, Drain 200, ExclTarget 206, UrgentHolds 0
+ROLLBACK: SURVIVED - no roll-back when a participant failed at level 0
+   seed 1: PASS; AInterOld 0, AInterNew 0, Order 0, Drain 0, ExclTarget 0, UrgentHolds 0
+   seed 2: PASS; AInterOld 0, AInterNew 0, Order 0, Drain 0, ExclTarget 0, UrgentHolds 0
+   seed 3: PASS; AInterOld 0, AInterNew 0, Order 0, Drain 0, ExclTarget 0, UrgentHolds 0
+P1WAIT: SURVIVED - phase 1 ends on the first acknowledgement instead of all
+   seed 1: PASS; AInterOld 0, AInterNew 0, Order 0, Drain 0, ExclTarget 0, UrgentHolds 0
+   seed 2: PASS; AInterOld 0, AInterNew 0, Order 0, Drain 0, ExclTarget 0, UrgentHolds 0
+   seed 3: PASS; AInterOld 0, AInterNew 0, Order 0, Drain 0, ExclTarget 0, UrgentHolds 0
+DRAIN: CAUGHT - drain skipped (phase 2 right after phase 1)
+   seed 1: FAIL; AInterOld 0, AInterNew 0, Order 0, Drain 2798, ExclTarget 2798, UrgentHolds 0
+   seed 2: FAIL; AInterOld 0, AInterNew 0, Order 0, Drain 2783, ExclTarget 2783, UrgentHolds 0
+   seed 3: FAIL; AInterOld 0, AInterNew 0, Order 0, Drain 2875, ExclTarget 2875, UrgentHolds 0
+DRAINFAIL: CAUGHT - drain does not wait for failed participants (first version)
+   seed 1: FAIL; AInterOld 0, AInterNew 0, Order 0, Drain 1, ExclTarget 1, UrgentHolds 0
+   seed 2: FAIL; AInterOld 0, AInterNew 0, Order 0, Drain 3, ExclTarget 3, UrgentHolds 0
+   seed 3: FAIL; AInterOld 0, AInterNew 0, Order 0, Drain 1, ExclTarget 1, UrgentHolds 0
+CLEAR: CAUGHT - commands to failed participants not withdrawn at the end (first version)
+   seed 1: FAIL; AInterOld 0, AInterNew 0, Order 2, Drain 0, ExclTarget 16, UrgentHolds 0
+   seed 2: PASS; AInterOld 0, AInterNew 0, Order 0, Drain 0, ExclTarget 0, UrgentHolds 0
+   seed 3: PASS; AInterOld 0, AInterNew 0, Order 0, Drain 0, ExclTarget 0, UrgentHolds 0
+caught 4 / 7
